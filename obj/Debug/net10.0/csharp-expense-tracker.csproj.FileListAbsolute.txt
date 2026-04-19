@@ -1,0 +1,14 @@
+D:\projects\csharp-expense-tracker\bin\Debug\net10.0\csharp-expense-tracker.exe
+D:\projects\csharp-expense-tracker\bin\Debug\net10.0\csharp-expense-tracker.deps.json
+D:\projects\csharp-expense-tracker\bin\Debug\net10.0\csharp-expense-tracker.runtimeconfig.json
+D:\projects\csharp-expense-tracker\bin\Debug\net10.0\csharp-expense-tracker.dll
+D:\projects\csharp-expense-tracker\bin\Debug\net10.0\csharp-expense-tracker.pdb
+D:\projects\csharp-expense-tracker\obj\Debug\net10.0\csharp-expense-tracker.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\csharp-expense-tracker\obj\Debug\net10.0\csharp-expense-tracker.AssemblyInfoInputs.cache
+D:\projects\csharp-expense-tracker\obj\Debug\net10.0\csharp-expense-tracker.AssemblyInfo.cs
+D:\projects\csharp-expense-tracker\obj\Debug\net10.0\csharp-expense-tracker.csproj.CoreCompileInputs.cache
+D:\projects\csharp-expense-tracker\obj\Debug\net10.0\csharp-expense-tracker.dll
+D:\projects\csharp-expense-tracker\obj\Debug\net10.0\refint\csharp-expense-tracker.dll
+D:\projects\csharp-expense-tracker\obj\Debug\net10.0\csharp-expense-tracker.pdb
+D:\projects\csharp-expense-tracker\obj\Debug\net10.0\csharp-expense-tracker.genruntimeconfig.cache
+D:\projects\csharp-expense-tracker\obj\Debug\net10.0\ref\csharp-expense-tracker.dll
